@@ -40,9 +40,8 @@ export const PROFILE = {
   email: 'guloanotona67@gmail.com',
   githubUrl: 'https://github.com/anotonagulo',
   linkedinUrl: 'https://linkedin.com/in/anotona-gulo',
-  heroImage: '/src/assets/images/hero_hardware_workbench_1795795886249.jpg',
-  heroImageAlt:
-    'Meja kerja elektronika dengan prototipe PCB kustom, mikrokontroler, dan probe osiloskop',
+  heroImage: '/assets/aistudio/file_00000000076c81fa90b4892ee73ec552_2ae07ff7.png',
+  heroImageAlt: 'Foto profil formal Anotona Gulo, mahasiswa Teknik Elektro',
   headlineRoles: [
     'Embedded Systems & Mikrokontroler',
     'Otomasi Industri & Pemrograman PLC',
