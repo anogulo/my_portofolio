@@ -1,0 +1,6 @@
+{
+  "name": "Anotona Gulo — Portofolio Teknik Elektro",
+  "description": "Portofolio pribadi Anotona Gulo, mahasiswa Teknik Elektro di Bengkalis, Riau. Berfokus pada sistem embedded, otomasi industri (PLC), Internet of Things (IoT), desain PCB, dan pemrograman C/C++.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
